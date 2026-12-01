@@ -60,12 +60,9 @@ The November 2, 3, and 5 application and Terraform checks are point-in-time evid
 
 ## Technical Documentation
 
-- [Architecture design and routing](docs/architecture.md)
-- [Architecture diagram](docs/architecture-diagram.md)
 - [EC2 deployment guide for the original environment](docs/deployment-guide.md)
 - [Independent fresh-account deployment guide](docs/independent-deployment-guide.md)
 - [Troubleshooting case study](docs/troubleshooting.md)
-- [Terraform operations and remote state](docs/terraform-operations.md)
 - [Evidence index and screenshots](evidence/README.md)
 - [Terraform and original EC2 validation record](evidence/terraform-validation.md)
 - [Isolated fresh user-data bootstrap verification](evidence/project01-userdata-fresh-test.md)
